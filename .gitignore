@@ -1,0 +1,24 @@
+# Dependencies & Builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/vendor/
+
+# Environment & Secrets (NEVER commit real keys)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.key
+*.pem
+
+# OS & IDE
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
